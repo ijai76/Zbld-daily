@@ -1,0 +1,8 @@
+name: ZeiDailyRewards
+version: 1.0
+main: com.zei.dailyrewards.ZeiDailyRewards
+api-version: 1.20
+commands:
+  zb:daily:
+    description: Claim daily rewards
+    
